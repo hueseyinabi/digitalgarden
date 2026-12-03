@@ -7,6 +7,7 @@ Eine #MOC, die als Companion bei der Arbeit dienen soll, in dem es Links zu wich
 
 >[!key] Key MOCs 
 >- [Clinical Reasoning](clinical-reasoning.html) 
+>- [Curriculum anthropologicum](curriculum-anthropologicum.html) 
 
 ## Clinical Corner 🩺 
 
@@ -23,6 +24,7 @@ Eine #MOC, die als Companion bei der Arbeit dienen soll, in dem es Links zu wich
 - Notfallanamnese.odt 
 - [ ] rapid neuro exam 
 - [ ] comprehensive neuro exam 
+- [ ] Skills Lab CT Befundungsstrategien
 
 ### Tools 🔨 
 
