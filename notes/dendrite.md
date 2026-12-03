@@ -3,8 +3,6 @@ title: "DENDRITE"
 Aliases: [ "#SYNAPSE" ]
 ---
 
-![150](../assets/garden.svg)
-
 Eine #MOC, die als Companion bei der Arbeit dienen soll, in dem es Links zu wichtigen files, die ich häufig brauche sammelt, dient auch als step-by-step Anleitung für den wissenschaftlichen Prozess.
 
 >[!key] Key MOCs 
@@ -67,6 +65,10 @@ Eine #MOC, die als Companion bei der Arbeit dienen soll, in dem es Links zu wich
 	3. [Biostatistik](biostatistik.html) 
 	4. [statistical software](statistical-software.html)  
 	5. Authoring 
+
+---
+
+![150](../assets/garden.svg)
 
 <hr style="border: none; height: 1px; border-bottom: 1px solid; border-image-slice: 1; border-width: 3px; border-image-source: linear-gradient(to right, transparent, lightsalmon, transparent); margin-top: 20px; margin-bottom: 20px; ">
 
