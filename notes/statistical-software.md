@@ -40,7 +40,7 @@ tags: biosync/systems/subtag SYNAPSE
 
 >[!warning] alle genutzten Tools (inkl. Packages) müssen zitiert werden!
 
-![../../../../../ressources/!Media/workflow_md.svg](../assets/workflow-md.svg)
+![workflow_md.svg](../assets/workflow-md.svg)
 
 1. 3 Ordner anglegen mit folgender Hierarchie (inspiriert von Danny Arendts)
 	- PROJEKT_NAME
@@ -70,7 +70,7 @@ tags: biosync/systems/subtag SYNAPSE
 	- mermaid für data flow / pipelines
 	- "flow-package" für Visualisierung der code-logik
 5. grobe Statistik mit Jamovi machen
-6. überarbeiten mit Qwen Coder Next & alten Skripten
+6. ggf. überarbeiten mit Qwen Coder Next & alten Skripten
 7. beim eintragen von Fragebogen-Daten eine Art tabellarisches "Tagebuch" führen, in dem ich für jeden Patienten kommentiere, ob mir irgendetwas komisch vorkam z.B. ob etwas unleserlich war & dann wie und warum ich mich entschieden habe
 
 ## "Regeln"
