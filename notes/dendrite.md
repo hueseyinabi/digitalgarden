@@ -51,7 +51,7 @@ Eine #MOC, die als Companion bei der Arbeit dienen soll, in dem es Links zu wich
 2. intensive Literaturrecherche dazu & Brainstorming mit Zotero
 	- + Beaver
 	- + ResearchRabbitt
-	- + BetterNotes -> Reading Logs erstellen
+	- + BetterNotes → Reading Logs erstellen
 	- für gut etablierte Sachen: in Obsidian ausformulierte Notizen erstellen mit MindMap zur Forschungslandschaft im SciScape 
 		- bei gut etablierten Dingen ggf. Ankis erstellen
 3. Forschungsfrage formulieren
