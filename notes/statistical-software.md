@@ -65,13 +65,12 @@ tags: biosync/systems/subtag SYNAPSE
 > 	- https://sourceforge.net/projects/recsveditor/ 
 > 	- LibreOffice Calc (bei import konfigurieren, damit kein auto-transform)
 
-3. Projekt in RStudio erstellen
+5. grobe Statistik mit Jamovi machen
+6. ggf. überarbeiten mit Qwen Coder Next & alten Skripten
 4. HTML-Homepage mit Quarto erstellen mit Kontext; local links & Erklärungen zu allen wichtigen files
 	- mermaid für data flow / pipelines
 	- "flow-package" für Visualisierung der code-logik
-5. grobe Statistik mit Jamovi machen
-6. ggf. überarbeiten mit Qwen Coder Next & alten Skripten
-7. beim eintragen von Fragebogen-Daten eine Art tabellarisches "Tagebuch" führen, in dem ich für jeden Patienten kommentiere, ob mir irgendetwas komisch vorkam z.B. ob etwas unleserlich war & dann wie und warum ich mich entschieden habe
+1. beim eintragen von Fragebogen-Daten eine Art tabellarisches "Tagebuch" führen, in dem ich für jeden Patienten kommentiere, ob mir irgendetwas komisch vorkam z.B. ob etwas unleserlich war & dann wie und warum ich mich entschieden habe
 
 ## "Regeln"
 
