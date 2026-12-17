@@ -70,10 +70,9 @@ tags: biosync/systems/subtag SYNAPSE
 
 - wenn R-Pakete benötigt: Rocker + LogR, ggf. Debugging w/ QwenCoder Next
 	- "flow-package" für Visualisierung der code-logik
-1. HTML-Homepage mit Quarto erstellen mit Kontext; local links & Erklärungen zu allen wichtigen files
-	- mermaid für data flow / pipelines
+- mermaid für data flow / pipelines
 	- 
-2. beim eintragen von Fragebogen-Daten eine Art tabellarisches "Tagebuch" führen, in dem ich für jeden Patienten kommentiere, ob mir irgendetwas komisch vorkam z.B. ob etwas unleserlich war & dann wie und warum ich mich entschieden habe
+- beim eintragen von Fragebogen-Daten eine Art tabellarisches "Tagebuch" führen, in dem ich für jeden Patienten kommentiere, ob mir irgendetwas komisch vorkam z.B. ob etwas unleserlich war & dann wie und warum ich mich entschieden habe
 
 ## "Regeln"
 
