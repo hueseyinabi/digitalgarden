@@ -69,7 +69,7 @@ tags: biosync/systems/subtag SYNAPSE
 ### bei Bedarf
 
 - wenn R-Pakete benötigt: Rocker + LogR, ggf. Debugging w/ QwenCoder Next
-	- "flow-package" für Visualisierung der code-logik
+	- "flow"-package für Visualisierung der code-logik
 - mermaid für data flow / pipelines
 - beim eintragen von Fragebogen-Daten eine Art tabellarisches "Tagebuch" führen, in dem ich für jeden Patienten kommentiere, ob mir irgendetwas komisch vorkam z.B. ob etwas unleserlich war & dann wie und warum ich mich entschieden habe
 
