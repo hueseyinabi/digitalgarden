@@ -50,10 +50,10 @@ tags: biosync/systems/subtag SYNAPSE
 				- dürfen nicht von R direkt modifiziert werden!
 					- daher schreibgeschützt
 			- export: für Grafiken, Tabellen
-2. Datengewinnung: Jamovis Spreadsheet Feature
-3. grobe Statistik mit Jamovi machen
+2. Datengewinnung: CSV-Editors nutzen (s.u.)
+3. für die grobe Statistik: RCommander + tmpltR (WIP)
 
->[!info]- Alternativen
+>[!info]- CSV-Editors
 > - Linux: Kate (integrated in RKWard)
 > - Windows: Notepad++ mit CSVLint (bzw. jeder andere Text Editor)
 > ![725](../assets/pasted-image-20250124144707.png)
