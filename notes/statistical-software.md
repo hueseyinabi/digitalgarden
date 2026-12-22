@@ -51,7 +51,7 @@ tags: biosync/systems/subtag SYNAPSE
 					- daher schreibgeschützt
 			- export: für Grafiken, Tabellen
 2. Datengewinnung: CSV-Editors nutzen (s.u.)
-3. für die grobe Statistik: RCommander + tmpltR (WIP)
+3. Statistik: RCommander + tmpltR (WIP), ggf. Debugging w/ QwenCoder Next
 
 >[!info]- CSV-Editors
 > - Linux: Kate (integrated in RKWard)
