@@ -23,7 +23,7 @@ tags: biosync/systems/subtag SYNAPSE
 ---
 
 - Excel
-- jamovi
+- jamovi (!)
 - SPSS
 - PSPP ඞ
 - JASP (https://jasp-stats.org → ""für Bayesianische Statistik"")
