@@ -29,6 +29,7 @@ Mit diesen Themen möchte ich mich mein Leben lang immer wieder mit Durchlesen v
 >	- [x] für Innere erledigt
 >- [ ] im Laufe des Lernens: in einigen Semestern habe ich nicht so sehr an CA gedacht. Notes durchgehen & passende Ankis mit CA ergänzen #todo 
 >- [ ] Unterlagen aus Gesprächsführung & MPMS2 backuppen #todo 
+>- [ ] #todo 
 
 ## Module
 
