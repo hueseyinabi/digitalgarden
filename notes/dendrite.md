@@ -61,7 +61,7 @@ Eine #MOC, die als Companion bei der Arbeit dienen soll, in dem es Links zu wich
 	2. eLab 
 	3. [Biostatistik](biostatistik.html) 
 	4. [statistical software](statistical-software.html)  
-	5. Authoring: Reading Logs & Obsidian-Notizen nochmal durchlesen
+	5. Authoring 
 
 ---
 
