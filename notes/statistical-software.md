@@ -55,13 +55,14 @@ tags: biosync/systems/subtag SYNAPSE
 	- "flow"-package für Visualisierung der Code-Logik (schnelleres Wiedererinnern nach Pause vom Coding)
 4. Authoring: Quarto
 
->[!info]- CSV-Editors
+>[!info]+ CSV-Editors
 > - Linux: Kate (integrated in RKWard)
 > - Windows: Notepad++ mit CSVLint (bzw. jeder andere Text Editor)
 > ![725](../assets/pasted-image-20250124144707.png)
 > - regelmäßige backups!!
-> - wenn unbedingt sheet-editor nötig, mit möglichst wenig Automatisierung:
+> - wenn sheet-editor nötig, mit möglichst wenig Automatisierung:
 > 	- DataEditR (direkt in Rstudio!)
+> 	- tablecruncher
 > 	- Comma Chameleon von Open Data Institute
 > 	- https://www.visidata.org/ 
 > 	- Gnumeric
